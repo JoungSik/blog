@@ -47,7 +47,6 @@ Redmine 을 사용하기 위해서는 기본적인 설정이 필요합니다.
 
 - Ruby 3.x
 - SQLite3
-- Google SMTP (설정 방법은 [이 글](https://joungsik.github.io/post/%EB%AC%B4%EB%A3%8C%EB%A1%9C-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EB%B3%B4%EB%82%B4%EA%B8%B0-google-smtp-%EC%84%9C%EB%B2%84-%EC%84%A4%EC%A0%95-%EB%B0%A9%EB%B2%95/)을 참고하면 좋습니다.)
 - secret_token 대신 Rails Credentials
 - Rails HTTP/2 프록시 (thruster)
 - bootsnap
