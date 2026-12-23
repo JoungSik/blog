@@ -10,7 +10,7 @@
 
 ### Site
 - [blog](https://joungsik.github.io/)
-- [my-claude-skills](https://github.com/JoungSik/my-claude-skills)
+- [my-agent-skills](https://github.com/JoungSik/my-agent-skills)
 - [console](https://console.joungsik.com)
 - [banjiha](https://js-banjiha.cloud/)
 - [railyard](https://joungsik.github.io/railyard-app/)
