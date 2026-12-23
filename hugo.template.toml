@@ -1,5 +1,5 @@
 baseURL = 'https://joungsik.github.io/'
-languageCode = 'ko-kr'
+locale = 'ko-kr'
 title = 'Joungsik의 기술 블로그'
 theme = "github-style"
 pygmentsCodeFences = true
